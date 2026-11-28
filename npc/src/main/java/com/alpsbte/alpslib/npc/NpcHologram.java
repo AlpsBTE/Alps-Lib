@@ -18,6 +18,7 @@ import java.util.ArrayList;
 /**
  * NPC name-tag hologram to show above npc head.
  */
+@Deprecated(forRemoval = true, since = "1.0.39")
 public class NpcHologram extends DecentHologramDisplay {
     private static final double NPC_HOLOGRAM_Y = 2.3;
     private static final double NPC_HOLOGRAM_Y_WITH_ACTION_TITLE = 2.6;

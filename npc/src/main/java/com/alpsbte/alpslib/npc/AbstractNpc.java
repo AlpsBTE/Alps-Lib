@@ -20,6 +20,7 @@ import java.util.Objects;
  * Using SkinFetcher to get minecraft skin from signature or player UUID.
  * @see SkinFetcher
  */
+@Deprecated(forRemoval = true, since = "1.0.39")
 public abstract class AbstractNpc {
     /**
      * All active NPC constructed by the abstract class.
