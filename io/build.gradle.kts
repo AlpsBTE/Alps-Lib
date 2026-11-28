@@ -8,9 +8,9 @@ dependencies {
     compileOnly(libs.commons.io.commons.io)
     compileOnly(libs.org.jetbrains.annotations)
     compileOnly(libs.com.zaxxer.hikaricp)
-    compileOnly(libs.com.alpsbte.alpslib.alpslib.utils)
+    api(project(":alpslib-utils"))
     compileOnly(libs.configurate.yaml)
 }
 
 description = "AlpsLib-IO"
-version = "1.2.5"
+version = "1.2.6"

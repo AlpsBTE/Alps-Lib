@@ -3,7 +3,7 @@ plugins {
 }
 
 dependencies {
-    api(libs.com.alpsbte.alpslib.alpslib.utils)
+    api(project(":alpslib-utils"))
     api(project(":alpslib-io"))
     api(libs.com.alpsbte.canvas)
     api(libs.com.github.cryptomorin.xseries)
